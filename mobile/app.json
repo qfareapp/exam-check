@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "CopyCheck",
+    "slug": "copycheck",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.copycheck.app"
+    },
+    "plugins": [
+      "expo-image-picker"
+    ],
+    "extra": {
+      "apiBaseUrl": "http://192.168.15.129:5001/api"
+    }
+  }
+}
+
